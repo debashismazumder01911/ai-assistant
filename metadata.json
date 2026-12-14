@@ -1,0 +1,6 @@
+{
+  "name": "Personal AI Agent",
+  "description": "Autonomous Personal AI Assistant for Android built with Flutter, Firebase Authentication, Cloud Firestore, and bilingual Bengali & English support.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
